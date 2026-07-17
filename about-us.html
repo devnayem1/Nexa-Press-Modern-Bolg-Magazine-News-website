@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us / Nexa Press-Modern Bolg,Magazine & News website</title>
+    <link rel="icon" href="dist/images/favicon.png" type="image/x-icon">
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" href="dist/css/slick.css">
+    <link rel="stylesheet" href="dist/css/slick-theme.css">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="dist/css/main.css">
+
+    <!-- Theme pre-paint guard — prevents dark-mode flash before main.js runs -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem("theme") === "dark") {
+                    document.documentElement.classList.add("theme-dark");
+                }
+            } catch (e) {}
+        })();
+    </script>
+</head>
+
+<body class="home-5">
+
+    <!-- Background image -->
+    <div class="top-bg-image">
+        <img src="dist/images/bg-top.png" alt="bg-top">
+    </div>
+
+     <!-- Header Section -->
+    <header class="header-section pt-4 pb-5">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg custom-navbar">
+                <a class="navbar-brand" href="index.html">
+                    <img class="light-logo" alt="header-logo" src="dist/images/logo.png">
+                    <img class="dark-logo" alt="header-logo" src="dist/images/nexapress-white-logo.png">
+                </a>
+                <button aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler menu-toggler" data-bs-target="#navMenu" data-bs-toggle="collapse"
+                    type="button">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                    <ul class="navbar-nav align-items-center gap-3">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Demos
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="index.html">Home Demo 1</a></li>
+                                <li><a class="dropdown-item" href="home-page-2.html">Home Demo 2</a></li>
+                                <li><a class="dropdown-item" href="home-page-3.html">Home Demo 3</a></li>
+                                <li><a class="dropdown-item" href="home-page-4.html">Home Demo 4</a></li>
+                                <li><a class="dropdown-item" href="home-page-5.html">Home Demo 5</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Features
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="standard-post.html">Standard Post</a></li>
+                                <li><a class="dropdown-item" href="featured-post.html">Featured Post</a></li>
+                                <li><a class="dropdown-item" href="split-post.html">Split Header Post</a></li>
+                                <li><a class="dropdown-item" href="overlay-post.html">Overlay Post</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown mega-menu">
+                            <a class="nav-link dropdown-toggle" href="technologies-categories.html">
+                                Categories
+                            </a>
+                            <div class="dropdown-menu mega-dropdown">
+                                <div class="mega-grid">
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-1" src="dist/images/mega-menu-1.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Technology</h6>
+                                            <span>20+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-2" src="dist/images/mega-menu-2.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Business</h6>
+                                            <span>100+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-3" src="dist/images/mega-menu-3.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Lifestyle</h6>
+                                            <span>200+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-4" src="dist/images/mega-menu-4.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Travel</h6>
+                                            <span>300+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-5" src="dist/images/mega-menu-5.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Health</h6>
+                                            <span>150+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="mega-footer">
+                                    <a href="technologies-categories.html">Explore More <img alt="explore more"
+                                            src="dist/images/explore-more.svg"></a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Pages
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="about-us.html">About Us</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="web-stories.html">Web Stories</a></li>
+                                <li><a class="dropdown-item" href="contact-us.html">Contact Us</a></li>
+                                <li><a class="dropdown-item" href="search.html">Search</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <div class="theme-toggle" id="themeToggle">
+                                <img alt="toggle" class="toggle-icon dark-icon" src="dist/images/theme-change-icon.svg">
+                                <div class="toggle-circle"></div>
+                                <img alt="toggle" class="toggle-icon light-icon" src="dist/images/moon-stars.svg">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section story-press fade-animation">
+        <div class="container">
+
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center mb-3">
+                    <h1>
+                        The Story Behind Nexa Press
+                    </h1>
+
+                    <p>
+                        What started as an idea to simplify blogging has grown into a flexible and elegant solution
+                        for
+                        modern publishers.
+                        We combine thoughtful design with powerful features to help creators focus on what matters
+                        most—telling great stories.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+
+                <div class="col-xl-7 col-lg-12">
+                    <div class="row h-100">
+                        <div class="col-lg-7">
+                            <div class="story-card image-card h-100">
+                                <img src="dist/images/story-press-img-1.png" alt="story"
+                                    class="img-fluid w-100 h-100 object-fit-cover rounded-5 mb-lg-0 mb-3">
+                            </div>
+                        </div>
+
+                        <div class="col-lg-5">
+                            <div class="d-flex flex-column gap-3 h-100">
+
+                                <div class="stats-card flex-fill">
+                                    <a href="technologies-categories.html" class="icon-btn">
+                                        <img src="dist/images/arrow-primary.svg" alt="arrow">
+                                    </a>
+
+                                    <small>Powerful Content <br> Platform</small>
+
+                                    <div class="d-flex justify-content-between align-items-end mt-3">
+                                        <strong>375K+</strong>
+                                        <span>Articles <br> Published</span>
+                                    </div>
+                                </div>
+
+                                <div class="stats-card flex-fill">
+                                    <a href="technologies-categories.html" class="icon-btn">
+                                        <img src="dist/images/arrow-primary.svg" alt="arrow">
+                                    </a>
+
+                                    <small>Happy Readers</small>
+
+                                    <div class="d-flex justify-content-between align-items-end mt-3">
+                                        <strong>1.5M</strong>
+
+                                        <div class="reader-group me-lg-0 me-5">
+                                            <img class="z-2" src="dist/images/story-press-avatar1.png" alt="avatar">
+                                            <img class="z-1" src="dist/images/story-press-avatar2.png" alt="avatar">
+                                            <img class="border-color z-0 m-0" src="dist/images/story-press-avatar3.png"
+                                                alt="avatar">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="stats-card flex-fill">
+                                    <a href="technologies-categories.html" class="icon-btn">
+                                        <img src="dist/images/arrow-primary.svg" alt="arrow">
+                                    </a>
+
+                                    <small>Creative Authors</small>
+
+                                    <div class="d-flex justify-content-between align-items-end mt-3">
+                                        <strong>120+</strong>
+                                        <span>Active <br> Contributors</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-5 col-lg-12">
+                    <div class="row h-100">
+                        <div class="col-lg-5 order-xl-1 order-2">
+                            <div class="story-card image-card h-100">
+                                <img src="dist/images/story-press-img-2.png" alt="story"
+                                    class="img-fluid w-100 h-100 object-fit-cover rounded-5 mt-lg-0 mt-3">
+                            </div>
+                        </div>
+
+                        <div class="col-lg-7 order-xl-2 order-1">
+                            <div class="global-card h-100">
+
+                                <div class="icon-btn bg-transparent">
+                                    <img src="dist/images/arrow-primary.svg" alt="arrow">
+                                </div>
+
+                                <img src="dist/images/story-press-img-3.png"
+                                    class="img-fluid w-100 object-fit-cover rounded-4 mb-3 global-card-img" alt="story">
+
+                                <div class="global-content">
+                                    <small>Global Reach</small>
+
+                                    <div class="d-flex justify-content-between align-items-end mt-2">
+                                        <strong class="text-white">100+</strong>
+                                        <span>Countries <br> Served</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="bottom-content mt-4">
+                        <p>Welcome to Nexa Press — a modern publishing platform designed for creators, thinkers, and
+                            storytellers. Whether you're here to explore insightful articles, discover new trends, or
+                            share your own voice, Nexa Press is built to inspire and connect.</p>
+                        <p>We believe that every story matters. Our goal is to provide a clean, powerful, and engaging
+                            space where content feels meaningful and experiences feel seamless.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content & Editorial -->
+    <div class="content-and-social pt-4 fade-animation">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 order-lg-1 order-2">
+                    <div class="content-social-card content-card mb-3">
+                        <h2 class="h3">Content & Editorial</h2>
+                        <p>We help creators publish high-quality content with ease. From blog writing to editorial
+                            structure, Nexa Press ensures every post looks professional and engaging.
+                        </p>
+                        <ul>
+                            <li>Blog & Magazine Content</li>
+                            <li>Editorial Planning & Layout</li>
+                            <li>SEO Optimization</li>
+                            <li>Content Strategy</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-social-card social-card text-white">
+                        <h2 class="text-white h3">Social Media & Growth</h2>
+                        <p>Expand your reach and connect with a wider audience through integrated social strategies and
+                            sharing tools.</p>
+                        <ul>
+                            <li>Social Media Integration</li>
+                            <li>Audience Engagement</li>
+                            <li>Content Promotion Tools</li>
+                            <li>Analytics & Insights</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-2 order-1 mb-lg-0 mb-3">
+                    <div class="right-side-img h-100">
+                        <img src="dist/images/content-and-social-right-img.png" alt="content-and-social-right-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Parters Section -->
+    <div class="our-parters-section py-5 fade-animation">
+        <div class="container-fluid p-0">
+            <div class="parters-slider">
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/ApplePay-logo.png" alt="ApplePay">
+                </div>
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/westrnunion-logo.png" alt="westrnunion">
+                </div>
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/Mastercard-logo.png" alt="Mastercard">
+                </div>
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/Skrill-logo.png" alt="Skrill">
+                </div>
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/Calendar-logo.png" alt="Calendar">
+                </div>
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/AmazonPay-logo.png" alt="AmazonPay">
+                </div>
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/Slack-logo.png" alt="Slack">
+                </div>
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/Discover-logo.png" alt="Discover">
+                </div>
+                <div class="partners-slid d-flex align-items-center mx-4">
+                    <img src="dist/images/UnionPay-logo.png" alt="UnionPay">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Our Customers -->
+    <section class="our-customers fade-animation">
+        <div class="container-fluid px-lg-2 px-0">
+            <div class="row justify-content-end">
+                <div class="col-lg-5 px-lg-3 px-4 align-self-center">
+                    <div class="our-customer-left-block py-5">
+                        <h2>Trusted by Our Customers</h2>
+                        <p>Real feedback from people who trust our work and value our quality.</p>
+
+                        <div class="trusted-slider">
+                            <div class="trusted-testimonial">
+                                <p>Dealing with a damaged roof is never easy, but HomePro made the entire process smooth
+                                    and
+                                    stress-free. What started as a frustrating leak quickly turned into a complete
+                                    transformation. Their team delivered exceptional craftsmanship using premium
+                                    materials,
+                                    leaving the home stronger, safer, and ready to face any storm.</p>
+
+                                <div class="profile d-flex align-items-center gap-3">
+                                    <img src="dist/images/Kende-Attila-profile.png" alt="Kende-Attila">
+                                    <div class="d-flex flex-column">
+                                        <strong>Kende Attila</strong>
+
+                                        <div class="rating-stars">
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                                                viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="trusted-testimonial">
+                                <p>Dealing with a damaged roof is never easy, but HomePro made the entire process smooth
+                                    and
+                                    stress-free. What started as a frustrating leak quickly turned into a complete
+                                    transformation. Their team delivered exceptional craftsmanship using premium
+                                    materials,
+                                    leaving the home stronger, safer, and ready to face any storm.</p>
+
+                                <div class="profile d-flex align-items-center gap-3">
+                                    <img src="dist/images/Kende-Attila-profile.png" alt="Kende-Attila">
+                                    <div class="d-flex flex-column">
+                                        <strong>Kende Attila</strong>
+
+                                        <div class="rating-stars">
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                                                viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="trusted-testimonial">
+                                <p>Dealing with a damaged roof is never easy, but HomePro made the entire process smooth
+                                    and
+                                    stress-free. What started as a frustrating leak quickly turned into a complete
+                                    transformation. Their team delivered exceptional craftsmanship using premium
+                                    materials,
+                                    leaving the home stronger, safer, and ready to face any storm.</p>
+
+                                <div class="profile d-flex align-items-center gap-3">
+                                    <img src="dist/images/Kende-Attila-profile.png" alt="Kende-Attila">
+                                    <div class="d-flex flex-column">
+                                        <strong>Kende Attila</strong>
+
+                                        <div class="rating-stars">
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                                                viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="trusted-testimonial">
+                                <p>Dealing with a damaged roof is never easy, but HomePro made the entire process smooth
+                                    and
+                                    stress-free. What started as a frustrating leak quickly turned into a complete
+                                    transformation. Their team delivered exceptional craftsmanship using premium
+                                    materials,
+                                    leaving the home stronger, safer, and ready to face any storm.</p>
+
+                                <div class="profile d-flex align-items-center gap-3">
+                                    <img src="dist/images/Kende-Attila-profile.png" alt="Kende-Attila">
+                                    <div class="d-flex flex-column">
+                                        <strong>Kende Attila</strong>
+
+                                        <div class="rating-stars">
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg class="active" xmlns="http://www.w3.org/2000/svg" width="36"
+                                                height="36" viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                                                viewBox="0 0 36 36" fill="none">
+                                                <path
+                                                    d="M16.0428 6.02131C16.6586 4.12604 19.3399 4.12604 19.9557 6.0213L21.5787 11.0162C21.8541 11.8638 22.6439 12.4376 23.5351 12.4376H28.787C30.7798 12.4376 31.6084 14.9877 29.9962 16.159L25.7473 19.246C25.0263 19.7699 24.7246 20.6984 25 21.546L26.6229 26.5409C27.2387 28.4362 25.0695 30.0122 23.4573 28.8408L19.2084 25.7538C18.4874 25.23 17.5111 25.23 16.7901 25.7538L12.5412 28.8408C10.929 30.0122 8.75977 28.4362 9.37558 26.5409L10.9985 21.546C11.2739 20.6984 10.9722 19.7699 10.2512 19.246L6.00232 16.159C4.39011 14.9877 5.21867 12.4376 7.21148 12.4376H12.4634C13.3546 12.4376 14.1445 11.8638 14.4199 11.0162L16.0428 6.02131Z">
+                                                </path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 p-0">
+                    <div class="our-customer-right-block h-100">
+                        <img src="dist/images/our-customer-right-block.png" alt="our-customer-right-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="creative-team-section fade-animation">
+        <div class="container">
+
+            <div class="row">
+                <div class="col-lg-6 mb-3">
+                    <div class="section-title">
+                        <h2>Meet Our Creative Team</h2>
+                        <p>
+                            A passionate group of designers, developers, and storytellers
+                            dedicated to building meaningful digital experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="creative-team-slider">
+
+                <!-- Card -->
+                <div class="team-slide">
+                    <div class="team-card pink-bg">
+
+                        <div class="team-image">
+                            <img src="dist/images/team-img1.png" alt="Sarah Miller">
+                        </div>
+
+                        <div class="team-info">
+                            <h3 class="mb-0 h5">Sarah Miller</h3>
+                            <span>Creative Director</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Card -->
+                <div class="team-slide">
+                    <div class="team-card purple-bg">
+
+                        <div class="team-image">
+                            <img src="dist/images/team-img2.png" alt="Michelle Adams">
+                        </div>
+
+                        <div class="team-info">
+                            <h3 class="mb-0 h5">Michelle Adams</h3>
+                            <span>Marketing Lead</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Card -->
+                <div class="team-slide">
+                    <div class="team-card blue-bg">
+
+                        <div class="team-image">
+                            <img src="dist/images/team-img3.png" alt="Mariya Norman">
+                        </div>
+
+                        <div class="team-info">
+                            <h3 class="mb-0 h5">Mariya Norman</h3>
+                            <span>Product Designer</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Card -->
+                <div class="team-slide">
+                    <div class="team-card peach-bg">
+
+                        <div class="team-image">
+                            <img src="dist/images/team-img4.png" alt="John Martin">
+                        </div>
+
+                        <div class="team-info">
+                            <h3 class="mb-0 h5">John Martin</h3>
+                            <span>Founder & CEO</span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Subscribe Form -->
+    <section class="subscribe-form mt-5 mb-4 fade-animation">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-11 mx-auto">
+                    <div class="subscribe-box">
+                        <div class="row align-items-center justify-content-between position-relative z-1">
+
+                            <!-- LEFT TEXT -->
+                            <div class="col-lg-6">
+                                <h4 class="subscribe-text mb-0 text-white">
+                                    Stay updated with the latest insights, tips, and trends — delivered straight to
+                                    your
+                                    inbox.
+                                </h4>
+                            </div>
+
+                            <!-- RIGHT FORM -->
+                            <div class="col-lg-5 mt-3 mt-lg-0">
+                                <form class="d-flex flex-wrap align-items-end gap-2 js-inline-feedback" action="#" method="post" novalidate>
+                                    <div class="flex-grow-1">
+                                        <label class="form-label small text-white mb-1">Your Email</label>
+                                        <input type="email" name="email" class="form-control" placeholder="Enter Your Email" aria-label="Email address" required>
+                                    </div>
+                                    <button type="submit" class="btn subscribe-btn">
+                                        Subscribe Now
+                                    </button>
+                                </form>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Footer section -->
+    <footer class="footer-section fade-animation">
+        <div class="main-footer">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="col-lg-5 mb-3 mb-lg-0">
+                        <div class="footer-logo">
+                            <a href="index.html"><img class="footer-light-logo" alt="Footer logo" src="dist/images/logo.png"></a>
+                            <a href="index.html"><img class="footer-dark-logo" alt="Footer logo" src="dist/images/nexapress-white-logo.png"></a>
+                        </div>
+                        <div class="disclaimer">
+                            <p>Delivering exactly what was needed with a strong focus on detail, our team ensured a
+                                professional approach throughout—resulting in solutions that enhance efficiency and
+                                performance.</p>
+                        </div>
+                        <div class="foo-social">
+                            <ul>
+                                <li>
+                                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img alt="facebook"
+                                            src="dist/images/footer-facebook.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://x.com/" target="_blank" rel="noopener noreferrer"><img alt="twitter"
+                                            src="dist/images/footer-twitter.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img alt="insta"
+                                            src="dist/images/footer-insta.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><img alt="linkedIn"
+                                            src="dist/images/footer-linkedin.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img alt="youtube"
+                                            src="dist/images/footer-youtube.svg"></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <strong class="menu-title">Demo</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="index.html">Home Demo 1</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-2.html">Home Demo 2</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-3.html">Home Demo 3</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-4.html">Home Demo 4</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-5.html">Home Demo 5</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <strong class="menu-title">Features</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="standard-post.html">Standard Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="featured-post.html">Featured Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="split-post.html">Split Header Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="overlay-post.html">Overlay Post</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <strong class="menu-title">Categories</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Trends</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Lifestyle</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Business</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Technologies</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="foo-bottom">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <span class="copyright">Copyright © 2026 All Rights Reserved || Designed By Developer Nayem.</span>
+                        </div>
+                        <div class="col-lg-6 text-md-end mt-md-0 mt-3">
+                            <div class="policy">
+                                <a class="me-4" href="privacy-policy.html">Privacy Policy</a>
+                                <a href="terms-of-use.html">Terms of Use</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Background image -->
+    <div class="bottom-bg-image">
+        <img src="dist/images/footer-bg-img.png" alt="bg-top">
+    </div>
+
+
+    <!-- jquery JS -->
+    <script src="dist/js/jquery.min.js"></script>
+    <!-- bootstrap JS -->
+    <script src="dist/js/bootstrap.bundle.min.js"></script>
+    <!-- slick JS -->
+    <script src="dist/js/slick.min.js"></script>
+    <!-- common JS -->
+    <script src="dist/js/main.js"></script>
+</body>
+
+
+
+</html>

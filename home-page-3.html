@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa Press 3</title>
+    <link rel="icon" href="dist/images/favicon.png" type="image/x-icon">
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" href="dist/css/slick.css">
+    <link rel="stylesheet" href="dist/css/slick-theme.css">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="dist/css/main.css">
+
+    <!-- Theme pre-paint guard — prevents dark-mode flash before main.js runs -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem("theme") === "dark") {
+                    document.documentElement.classList.add("theme-dark");
+                }
+            } catch (e) {}
+        })();
+    </script>
+</head>
+
+<body class="home-3">
+
+    <!-- Background image -->
+    <div class="top-bg-image">
+        <img src="dist/images/bg-top.png" alt="bg-top">
+    </div>
+
+  <!-- Header Section -->
+    <header class="header-section pt-4 pb-5">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg custom-navbar">
+                <a class="navbar-brand" href="index.html">
+                    <img class="light-logo" alt="header-logo" src="dist/images/logo.png">
+                    <img class="dark-logo" alt="header-logo" src="dist/images/nexapress-white-logo.png">
+                </a>
+                <button aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler menu-toggler" data-bs-target="#navMenu" data-bs-toggle="collapse"
+                    type="button">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                    <ul class="navbar-nav align-items-center gap-3">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Demos
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="index.html">Home Demo 1</a></li>
+                                <li><a class="dropdown-item" href="home-page-2.html">Home Demo 2</a></li>
+                                <li><a class="dropdown-item" href="home-page-3.html">Home Demo 3</a></li>
+                                <li><a class="dropdown-item" href="home-page-4.html">Home Demo 4</a></li>
+                                <li><a class="dropdown-item" href="home-page-5.html">Home Demo 5</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Features
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="standard-post.html">Standard Post</a></li>
+                                <li><a class="dropdown-item" href="featured-post.html">Featured Post</a></li>
+                                <li><a class="dropdown-item" href="split-post.html">Split Header Post</a></li>
+                                <li><a class="dropdown-item" href="overlay-post.html">Overlay Post</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown mega-menu">
+                            <a class="nav-link dropdown-toggle" href="technologies-categories.html">
+                                Categories
+                            </a>
+                            <div class="dropdown-menu mega-dropdown">
+                                <div class="mega-grid">
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-1" src="dist/images/mega-menu-1.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Technology</h6>
+                                            <span>20+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-2" src="dist/images/mega-menu-2.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Business</h6>
+                                            <span>100+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-3" src="dist/images/mega-menu-3.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Lifestyle</h6>
+                                            <span>200+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-4" src="dist/images/mega-menu-4.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Travel</h6>
+                                            <span>300+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-5" src="dist/images/mega-menu-5.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Health</h6>
+                                            <span>150+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="mega-footer">
+                                    <a href="technologies-categories.html">Explore More <img alt="explore more"
+                                            src="dist/images/explore-more.svg"></a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Pages
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="about-us.html">About Us</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="web-stories.html">Web Stories</a></li>
+                                <li><a class="dropdown-item" href="contact-us.html">Contact Us</a></li>
+                                <li><a class="dropdown-item" href="search.html">Search</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <div class="theme-toggle" id="themeToggle">
+                                <img alt="toggle" class="toggle-icon dark-icon" src="dist/images/theme-change-icon.svg">
+                                <div class="toggle-circle"></div>
+                                <img alt="toggle" class="toggle-icon light-icon" src="dist/images/moon-stars.svg">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Blog -->
+    <section class="hero-blog-section style-3 fade-animation">
+        <div class="container">
+            <h1 class="visually-hidden">Nexa Press Blog</h1>
+            <div class="row">
+                <div class="col-lg-12 d-lg-none d-block">
+                    <div class="category-badge">
+                        <a href="technologies-categories.html">
+                            <img src="dist/images/artificial-icon.svg" alt="technology">
+                            Technology
+                        </a>
+
+                        <a href="technologies-categories.html">
+                            <img src="dist/images/business-icon.svg" alt="business">
+                            Business
+                        </a>
+
+                        <a href="technologies-categories.html">
+                            <img src="dist/images/lifestyle-icon.svg" alt="lifestyle">
+                            Lifestyle
+                        </a>
+
+                        <a href="technologies-categories.html">
+                            <img src="dist/images/travel-icon.svg" alt="travel">
+                            Travel
+                        </a>
+
+                        <a href="technologies-categories.html">
+                            <img src="dist/images/health-icon.svg" alt="health">
+                            Health
+                        </a>
+
+                        <a href="technologies-categories.html">
+                            <img src="dist/images/yellow-entertainment-icon.svg" alt="entertainment">
+                            Entertainment
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <div class="hero-blog-card hero-blog-card-1">
+                        <div class="blog-bg-img">
+                            <img src="dist/images/home-3-blog-img-1.png" alt="home-3-blog-img-1">
+                        </div>
+
+                        <div class="blog-details nebo nebo--tr">
+                            <div class="category">
+                                <img src="dist/images/entertainment-icon.svg" alt="entertainment">
+                                Entertainment
+                            </div>
+                            <div class="blog-title">
+                                <h2>Best Music Apps to Stream Your Favorite Songs Anytime</h2>
+                            </div>
+
+                            <div class="continue-reading">
+                                Continue Reading
+
+                                <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8 mb-3">
+                    <div class="row">
+                        <div class="col-lg-12 d-lg-block d-none">
+                            <div class="category-badge">
+                                <a href="technologies-categories.html">
+                                    <img src="dist/images/artificial-icon.svg" alt="technology">
+                                    Technology
+                                </a>
+
+                                <a href="technologies-categories.html">
+                                    <img src="dist/images/business-icon.svg" alt="business">
+                                    Business
+                                </a>
+
+                                <a href="technologies-categories.html">
+                                    <img src="dist/images/lifestyle-icon.svg" alt="lifestyle">
+                                    Lifestyle
+                                </a>
+
+                                <a href="technologies-categories.html">
+                                    <img src="dist/images/travel-icon.svg" alt="travel">
+                                    Travel
+                                </a>
+
+                                <a href="technologies-categories.html">
+                                    <img src="dist/images/health-icon.svg" alt="health">
+                                    Health
+                                </a>
+
+                                <a href="technologies-categories.html">
+                                    <img src="dist/images/yellow-entertainment-icon.svg" alt="entertainment">
+                                    Entertainment
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-12">
+                            <div class="row">
+                                <div class="col-lg-6 mb-lg-0 mb-3">
+                                    <div class="hero-blog-card hero-blog-small-card">
+                                        <div class="blog-bg-img">
+                                            <img src="dist/images/home-3-blog-img-2.png" alt="home-3-blog-img-2">
+                                        </div>
+
+                                        <div class="blog-details nebo nebo--tr">
+                                            <div class="category">
+                                                <img src="dist/images/artificial-icon.svg" alt="artificial">
+                                                Artificial Intelligence
+                                            </div>
+                                            <div class="blog-title">
+                                                <h2>How Artificial Intelligence is Reshaping the Tech Industry</h2>
+                                            </div>
+
+                                            <div class="continue-reading">
+                                                Continue Reading
+
+                                                <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-6">
+                                    <div class="explore-category">
+                                        <div class="icons">
+                                            <img src="dist/images/explore-category-icon.svg" alt="explore-category">
+                                        </div>
+
+                                        <div class="explore-all-category">
+                                            <span>Explore <br> All Category</span>
+
+                                            <a href="standard-post.html"><img src="dist/images/arrow-primary.svg"
+                                                    alt="arrow-primary"></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <div class="card-image">
+                                <img src="dist/images/blog-card-mobile-img.png" alt="mobile">
+                            </div>
+                        </div>
+
+                        <div class="col-lg-8">
+                            <div class="hero-blog-card-2 hero-blog-card">
+
+                                <div class="blog-bg-img">
+                                    <img src="dist/images/home-3-blog-img-3.png" alt="home-3-blog-img-3">
+                                </div>
+
+                                <div class="blog-details">
+                                    <div class="category">
+                                        <img src="dist/images/entertainment-icon.svg" alt="entertainment">
+                                        Entertainment
+                                    </div>
+
+                                    <div class="blog-title">
+                                        <h2>The Rise of VR: Changing the Way We Interact with Tech</h2>
+                                    </div>
+
+                                    <div class="continue-reading">
+                                        Continue Reading
+
+                                        <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="web-story">
+                        <div class="web-story-slider">
+                            <div class="web-story-slid">
+                                <div class="story-card">
+                                    <img src="dist/images/web-strory-img.png" alt="strory"
+                                        class="strory-img-slid img-fluid">
+
+                                    <div class="story-overlay">
+                                        <h3 class="text-white">Health have become a top priority in today's fast-paced
+                                            world.</h3>
+                                        <div class="continue-reading">
+                                            <span>Continue Reading</span>
+                                            <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="web-story-slid">
+                                <div class="story-card">
+                                    <img src="dist/images/web-strory-img.png" alt="strory"
+                                        class="strory-img-slid img-fluid">
+
+                                    <div class="story-overlay">
+                                        <h3 class="text-white">Fitness is not about being better than someone else.</h3>
+                                        <div class="continue-reading">
+                                            <span>Continue Reading</span>
+                                            <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="web-story-slid">
+                                <div class="story-card">
+                                    <img src="dist/images/web-strory-img.png" alt="strory"
+                                        class="strory-img-slid img-fluid">
+
+                                    <div class="story-overlay">
+                                        <h3 class="text-white">Health have become a top priority in today's fast-paced
+                                            world.</h3>
+                                        <div class="continue-reading">
+                                            <span>Continue Reading</span>
+                                            <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="web-story-slid">
+                                <div class="story-card">
+                                    <img src="dist/images/web-strory-img.png" alt="strory"
+                                        class="strory-img-slid img-fluid">
+
+                                    <div class="story-overlay">
+                                        <h3 class="text-white">Fitness is not about being better than someone else.</h3>
+                                        <div class="continue-reading">
+                                            <span>Continue Reading</span>
+                                            <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="web-story-slid">
+                                <div class="story-card">
+                                    <img src="dist/images/web-strory-img.png" alt="strory"
+                                        class="strory-img-slid img-fluid">
+
+                                    <div class="story-overlay">
+                                        <h3 class="text-white">Health have become a top priority in today's fast-paced
+                                            world.</h3>
+                                        <div class="continue-reading">
+                                            <span>Continue Reading</span>
+                                            <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="web-story-slid">
+                                <div class="story-card">
+                                    <img src="dist/images/web-strory-img.png" alt="strory"
+                                        class="strory-img-slid img-fluid">
+
+                                    <div class="story-overlay">
+                                        <h3 class="text-white">Fitness is not about being better than someone else.</h3>
+                                        <div class="continue-reading">
+                                            <span>Continue Reading</span>
+                                            <a href="standard-post.html"> <img src="dist/images/arrow-primary.svg" alt="arrow"></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Read All Blogs -->
+    <section class="blog-section style-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 mx-auto mb-4">
+                    <div class="text-center fade-animation">
+                        <h2>Read All Blogs</h2>
+                        <p>Explore insightful articles, trending topics, and expert opinions from across the world — all
+                            in
+                            one place.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-bg card-1 fade-animation">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="blog-img">
+                            <div class="category">
+                                <img src="dist/images/travel-icon.svg" alt="travel icon">
+                                Tour & Travel
+                            </div>
+                            <img class="nebo nebo--tr" src="dist/images/home-3-blog-img-4.png" alt="home-3-blog-img-4">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="blog-content">
+                            <h3>Travel in the Modern World</h3>
+                            <p>Travel has evolved significantly with the advancement of technology. From booking flights
+                                online to exploring destinations through virtual guides, planning a trip has never been
+                                easier. Modern travelers seek convenience, unique experiences, and seamless journeys,
+                                making
+                                travel apps and smart tools an essential part of every adventure.</p>
+                            <a class="btn btn-arrow bg-white text-black rounded-5 mt-4" href="standard-post.html">Continue Reading <img
+                                    src="dist/images/arrow-primary.svg" alt="btn-arrow"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-bg card-2 fade-animation">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-lg-1 order-2">
+                        <div class="blog-content">
+                            <h3>Health & Wellness in the Digital Age</h3>
+                            <p>Health and wellness have become a top priority in today’s fast-paced world. With the rise
+                                of digital tools and fitness apps, people are now more aware of their physical and
+                                mental well-being than ever before. From tracking daily activity to following
+                                personalized diet plans, technology is helping individuals take better control of their
+                                health.</p>
+                            <a class="btn btn-arrow bg-white text-black rounded-5 mt-4" href="standard-post.html">Continue Reading <img
+                                    src="dist/images/arrow-primary.svg" alt="btn-arrow"></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-2 order-1">
+                        <div class="blog-img">
+                            <div class="category">
+                                <img src="dist/images/health-icon.svg" alt="health icon">
+                                Health & Fitness
+                            </div>
+                            <img class="nebo nebo--tl" src="dist/images/home-3-blog-img-6.png" alt="home-3-blog-img-6">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ad -->
+            <div class="col-lg-10 mx-auto fade-animation">
+                <div class="ad-images mb-3">
+                    <img src="dist/images/ad-3.png" alt="ad">
+                </div>
+            </div>
+
+            <div class="blog-bg card-3 fade-animation">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="blog-img">
+                            <div class="category">
+                                <img src="dist/images/lifestyle-icon.svg" alt="lifestyle icon">
+                                Lifestyle
+                            </div>
+                            <img class="nebo nebo--tr" src="dist/images/home-3-blog-img-7.png" alt="home-3-blog-img-7">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="blog-content">
+                            <h3>Lifestyle Trends Shaping Everyday Living</h3>
+                            <p>Lifestyle is no longer just about daily routines—it reflects how people balance work,
+                                health, and personal growth. Minimalism, productivity, and self-care are becoming key
+                                trends in modern living. With access to digital resources and tools, individuals are
+                                redefining their habits to create a more meaningful and balanced life.</p>
+                            <a class="btn btn-arrow bg-white text-black rounded-5 mt-4" href="standard-post.html">Continue Reading <img
+                                    src="dist/images/arrow-primary.svg" alt="btn-arrow"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscribe Form -->
+    <section class="subscribe-form mt-5 mb-4 fade-animation">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-11 mx-auto">
+                    <div class="subscribe-box">
+                        <div class="row align-items-center justify-content-between position-relative z-1">
+
+                            <!-- LEFT TEXT -->
+                            <div class="col-lg-6">
+                                <h4 class="subscribe-text mb-0 text-white">
+                                    Stay updated with the latest insights, tips, and trends — delivered straight to
+                                    your
+                                    inbox.
+                                </h4>
+                            </div>
+
+                            <!-- RIGHT FORM -->
+                            <div class="col-lg-5 mt-3 mt-lg-0">
+                                <form class="d-flex flex-wrap align-items-end gap-2 js-inline-feedback" action="#" method="post" novalidate>
+                                    <div class="flex-grow-1">
+                                        <label class="form-label small text-white mb-1">Your Email</label>
+                                        <input type="email" name="email" class="form-control" placeholder="Enter Your Email" aria-label="Email address" required>
+                                    </div>
+                                    <button type="submit" class="btn subscribe-btn">
+                                        Subscribe Now
+                                    </button>
+                                </form>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- Footer section -->
+    <footer class="footer-section fade-animation">
+        <div class="main-footer">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="col-lg-5 mb-3 mb-lg-0">
+                        <div class="footer-logo">
+                            <a href="index.html"><img class="footer-light-logo" alt="Footer logo" src="dist/images/logo.png"></a>
+                            <a href="index.html"><img class="footer-dark-logo" alt="Footer logo" src="dist/images/nexapress-white-logo.png"></a>
+                        </div>
+                        <div class="disclaimer">
+                            <p>Delivering exactly what was needed with a strong focus on detail, our team ensured a
+                                professional approach throughout—resulting in solutions that enhance efficiency and
+                                performance.</p>
+                        </div>
+                        <div class="foo-social">
+                            <ul>
+                                <li>
+                                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img alt="facebook"
+                                            src="dist/images/footer-facebook.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://x.com/" target="_blank" rel="noopener noreferrer"><img alt="twitter"
+                                            src="dist/images/footer-twitter.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img alt="insta"
+                                            src="dist/images/footer-insta.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><img alt="linkedIn"
+                                            src="dist/images/footer-linkedin.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img alt="youtube"
+                                            src="dist/images/footer-youtube.svg"></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <strong class="menu-title">Demo</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="index.html">Home Demo 1</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-2.html">Home Demo 2</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-3.html">Home Demo 3</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-4.html">Home Demo 4</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-5.html">Home Demo 5</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <strong class="menu-title">Features</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="standard-post.html">Standard Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="featured-post.html">Featured Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="split-post.html">Split Header Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="overlay-post.html">Overlay Post</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <strong class="menu-title">Categories</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Trends</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Lifestyle</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Business</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Technologies</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="foo-bottom">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <span class="copyright">Copyright © 2026 All Rights Reserved || Designed By Developer Nayem.</span>
+                        </div>
+                        <div class="col-lg-6 text-md-end mt-md-0 mt-3">
+                            <div class="policy">
+                                <a class="me-4" href="privacy-policy.html">Privacy Policy</a>
+                                <a href="terms-of-use.html">Terms of Use</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Background image -->
+    <div class="bottom-bg-image">
+        <img src="dist/images/footer-bg-img.png" alt="bg-top">
+    </div>
+
+
+    <!-- jquery JS -->
+    <script src="dist/js/jquery.min.js"></script>
+    <!-- bootstrap JS -->
+    <script src="dist/js/bootstrap.bundle.min.js"></script>
+    <!-- slick JS -->
+    <script src="dist/js/slick.min.js"></script>
+    <!-- common JS -->
+    <script src="dist/js/main.js"></script>
+</body>
+
+
+</html>

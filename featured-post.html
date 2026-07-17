@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Header Featured / Nexa Press-Modern Bolg,Magazine & News website</title>
+    <link rel="icon" href="dist/images/favicon.png" type="image/x-icon">
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" href="dist/css/slick.css">
+    <link rel="stylesheet" href="dist/css/slick-theme.css">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="dist/css/main.css">
+
+    <!-- Theme pre-paint guard — prevents dark-mode flash before main.js runs -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem("theme") === "dark") {
+                    document.documentElement.classList.add("theme-dark");
+                }
+            } catch (e) {}
+        })();
+    </script>
+</head>
+
+<body>
+
+    <!-- Background image -->
+    <div class="top-bg-image">
+        <img src="dist/images/bg-top.png" alt="bg-top">
+    </div>
+
+ <!-- Header Section -->
+    <header class="header-section pt-4 pb-5">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg custom-navbar">
+                <a class="navbar-brand" href="index.html">
+                    <img class="light-logo" alt="header-logo" src="dist/images/logo.png">
+                    <img class="dark-logo" alt="header-logo" src="dist/images/nexapress-white-logo.png">
+                </a>
+                <button aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler menu-toggler" data-bs-target="#navMenu" data-bs-toggle="collapse"
+                    type="button">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                    <ul class="navbar-nav align-items-center gap-3">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Demos
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="index.html">Home Demo 1</a></li>
+                                <li><a class="dropdown-item" href="home-page-2.html">Home Demo 2</a></li>
+                                <li><a class="dropdown-item" href="home-page-3.html">Home Demo 3</a></li>
+                                <li><a class="dropdown-item" href="home-page-4.html">Home Demo 4</a></li>
+                                <li><a class="dropdown-item" href="home-page-5.html">Home Demo 5</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Features
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="standard-post.html">Standard Post</a></li>
+                                <li><a class="dropdown-item" href="featured-post.html">Featured Post</a></li>
+                                <li><a class="dropdown-item" href="split-post.html">Split Header Post</a></li>
+                                <li><a class="dropdown-item" href="overlay-post.html">Overlay Post</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown mega-menu">
+                            <a class="nav-link dropdown-toggle" href="technologies-categories.html">
+                                Categories
+                            </a>
+                            <div class="dropdown-menu mega-dropdown">
+                                <div class="mega-grid">
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-1" src="dist/images/mega-menu-1.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Technology</h6>
+                                            <span>20+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-2" src="dist/images/mega-menu-2.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Business</h6>
+                                            <span>100+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-3" src="dist/images/mega-menu-3.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Lifestyle</h6>
+                                            <span>200+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-4" src="dist/images/mega-menu-4.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Travel</h6>
+                                            <span>300+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                    <a class="mega-item" href="technologies-categories.html">
+                                        <div class="mega-img">
+                                            <img alt="mega-menu-5" src="dist/images/mega-menu-5.png">
+                                        </div>
+                                        <div class="mega-content">
+                                            <h6>Health</h6>
+                                            <span>150+ Article</span>
+                                            <span class="mega-link">Explore Category</span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="mega-footer">
+                                    <a href="technologies-categories.html">Explore More <img alt="explore more"
+                                            src="dist/images/explore-more.svg"></a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#">
+                                Pages
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="about-us.html">About Us</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="web-stories.html">Web Stories</a></li>
+                                <li><a class="dropdown-item" href="contact-us.html">Contact Us</a></li>
+                                <li><a class="dropdown-item" href="search.html">Search</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <div class="theme-toggle" id="themeToggle">
+                                <img alt="toggle" class="toggle-icon dark-icon" src="dist/images/theme-change-icon.svg">
+                                <div class="toggle-circle"></div>
+                                <img alt="toggle" class="toggle-icon light-icon" src="dist/images/moon-stars.svg">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Single Blog Page -->
+    <section class="single-blog">
+        <h1 class="visually-hidden">Nexa Press Blog</h1>
+        <div class="container">
+            <div class="single-blog-card fade-animation">
+                <div class="single-blog-img">
+                    <img class="blog-card-bg" src="dist/images/home-4-blog-img-1.png" alt="home-4-blog-img">
+                </div>
+                <div class="single-blog-overly">
+                    <div class="left-content">
+                        <div class="cate-time-date">
+                            <div class="author">
+                                <img alt="Admin" src="dist/images/author-img.png">
+                                By Admin
+                            </div>
+                            <div class="category">
+                                <img alt="Artificial" src="dist/images/artificial-icon.svg">
+                                Artificial Intelligence
+                            </div>
+                            <div class="post-time-date">
+                                <div class="time">
+                                    <img alt="clock" src="dist/images/clock-icon.svg">
+                                    2 Min Read
+                                </div>
+                                <div class="date">
+                                    <img alt="calendar" src="dist/images/calendar-icon.svg">
+                                    Jan 13, 2026
+                                </div>
+                            </div>
+                        </div>
+                        <div class="post-title">
+                            <h2 class="text-white">The Future of Artificial Intelligence in Daily Life</h2>
+                        </div>
+                        <div class="short-description text-white">
+                            <p>Artificial Intelligence is rapidly shaping the future of how we live and work. From smart
+                                assistants to automated systems. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-lg-8 order-lg-1 order-2">
+                    <div class="single-blog-content">
+                        <p>Artificial Intelligence (AI) has rapidly transitioned from a futuristic concept into a
+                            powerful force shaping the modern world. What was once limited to research labs and
+                            experimental projects
+                            is now deeply embedded in everyday life. From the moment we unlock our smartphones using
+                            facial
+                            recognition to the personalized content we see on streaming platforms, AI is constantly
+                            working
+                            behind the scenes to enhance our digital experiences.</p>
+                        <p> In today’s fast-paced technological landscape, AI is not just a tool—it is a transformative
+                            driver of innovation. Businesses are leveraging AI to automate repetitive tasks, gain deeper
+                            insights from data, and deliver highly personalized services to their customers. At the same
+                            time, individuals are benefiting from smarter devices, improved healthcare solutions, and
+                            more efficient ways to manage daily activities.</p>
+
+                        <p> One of the most remarkable aspects of AI is its ability to learn and adapt. Through machine
+                            learning and advanced algorithms, systems can analyze vast amounts of data, recognize
+                            patterns,
+                            and make decisions with minimal human intervention. This capability is revolutionizing
+                            industries such as healthcare, finance, education, and transportation, opening new doors for
+                            growth and efficiency.</p>
+
+                        <div class="row">
+                            <div class="col-lg-2">
+                                <div class="ad mt-2 mb-4">
+                                    <img src="dist/images/ad-5.png" alt="ad">
+                                </div>
+                            </div>
+                            <div class="col-lg-10">
+                                <img class="blog-inner-img height-small" src="dist/images/single-blog-img-1.png"
+                                    alt="single-blog">
+                            </div>
+                        </div>
+
+                        <h3>How AI is Used Today</h3>
+
+                        <p>AI is already integrated into many tools and platforms we use daily. Virtual assistants,
+                            recommendation systems, and smart devices are just a few examples of its widespread
+                            adoption.</p>
+
+                        <ul>
+                            <li>Smart assistants (voice-based AI)</li>
+                            <li>Personalized recommendations (Netflix, YouTube)</li>
+                            <li>Chatbots for customer support</li>
+                            <li>Automation in industries</li>
+                        </ul>
+
+                        <h3>Benefits of AI</h3>
+
+                        <p>AI offers numerous advantages that improve efficiency and decision-making.</p>
+
+                        <ul>
+                            <li>Saves time through automation</li>
+                            <li>Enhances user experience</li>
+                            <li>Improves data analysis</li>
+                            <li>Reduces human error</li>
+                        </ul>
+
+                        <img class="blog-inner-img height-big" src="dist/images/single-blog-img-2.png"
+                            alt="single-blog-img">
+
+                        <p>However, with great power comes great responsibility. As AI continues to evolve, it raises
+                            important questions about ethics, privacy, and the future of work. While the technology
+                            offers incredible benefits, it also requires careful implementation and regulation to ensure
+                            it is used responsibly and fairly.</p>
+                        <p>Ultimately, Artificial Intelligence is not just shaping the future—it is defining the
+                            present. Understanding its impact, opportunities, and challenges is essential for anyone
+                            looking to stay relevant in an increasingly digital world.</p>
+
+                        <div class="testimonial">
+                            <p><i>“Artificial Intelligence is the new electricity. Just as electricity transformed
+                                    nearly every industry 100 years ago, AI is now doing the same.”</i></p>
+                            <div class="text-end">
+                                <span><i>— Andrew Ng</i></span>
+                            </div>
+                        </div>
+
+                        <h3>Challenges and Concerns</h3>
+                        <p>While Artificial Intelligence offers transformative benefits, it also introduces a range of
+                            complex challenges that cannot be ignored. As AI continues to integrate deeper into society,
+                            understanding and addressing these concerns becomes increasingly important for businesses,
+                            governments, and individuals alike.</p>
+
+                        <ul>
+                            <li>Data privacy issues</li>
+                            <li>Job displacement concerns</li>
+                            <li>Ethical considerations</li>
+                            <li>Dependency on technology</li>
+                        </ul>
+
+                        <h3>Future of AI</h3>
+                        <p>The future of AI looks promising, with advancements in machine learning, robotics, and
+                            natural language processing expected to revolutionize industries even further.</p>
+
+                        <div class="auther-card">
+
+                            <div class="blur-circle blur-circle-1"></div>
+                            <div class="blur-circle blur-circle-2"></div>
+                            <div class="blur-circle blur-circle-3"></div>
+
+                            <div class="row position-relative">
+                                <div class="col-lg-8">
+
+                                    <div class="d-flex align-items-center gap-4 mb-2">
+                                        <h3 class="mb-0">Auro Doe</h3>
+                                        <span class="author-bagde">Author</span>
+                                    </div>
+
+                                    <div class="auther-details">
+                                        <p>Auro is a tech writer focused on AI, web development, and digital trends. He
+                                            simplifies complex topics into clear, actionable insights to help readers
+                                            stay
+                                            informed and ahead in the digital world.</p>
+                                    </div>
+
+                                    <div class="follow-us py-3">
+                                        <strong class="d-block mb-1"><i>Follow Us On</i></strong>
+                                        <ul>
+                                            <li>
+                                                <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/"><img
+                                                        src="dist/images/facebook-black-icon.svg" alt="facebook"></a>
+                                            </li>
+                                            <li>
+                                                <a target="_blank" rel="noopener noreferrer" href="https://x.com/"><img
+                                                        src="dist/images/twitter-black-icon.svg" alt="twitter"></a>
+                                            </li>
+                                            <li>
+                                                <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/"><img
+                                                        src="dist/images/insta-black-icon.svg" alt="insta"></a>
+                                            </li>
+                                            <li>
+                                                <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/"><img
+                                                        src="dist/images/linkedIn-black-icon.svg" alt="linkedIn"></a>
+                                            </li>
+                                            <li>
+                                                <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/"><img
+                                                        src="dist/images/youtube-black-icon.svg" alt="youtube"></a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 position-relative">
+                                    <img class="author-image" src="dist/images/single-blog-author-full-img.png"
+                                        alt="author">
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="tags">
+                            <h3>Tags:</h3>
+                            <ul>
+                                <li><a href="technologies-categories.html">People</a></li>
+                                <li><a href="technologies-categories.html">Creativity</a></li>
+                                <li><a href="technologies-categories.html">Technology</a></li>
+                                <li><a href="technologies-categories.html">Innovation</a></li>
+                                <li><a href="technologies-categories.html">Digital Art</a></li>
+                                <li><a href="technologies-categories.html">AI</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="ad mb-4 px-3">
+                            <img src="dist/images/ad-4.png" alt="ad">
+                        </div>
+
+                        <div class="share-this">
+                            <strong>Share this</strong>
+                            <ul>
+                                <li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u="><img src="dist/images/share-facebook.svg" alt="facebook"></a></li>
+                                <li><a target="_blank" rel="noopener noreferrer" href="https://api.whatsapp.com/send?text=Check%20this%20article"><img src="dist/images/share-whatsapp.svg" alt="whatsapp"></a></li>
+                                <li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?url="><img src="dist/images/share-twitter.svg" alt="twitter"></a></li>
+                                <li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url="><img src="dist/images/share-linkedin.svg" alt="linkedin"></a></li>
+                                <li><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/"><img src="dist/images/share-insta.svg" alt="insta"></a></li>
+                                <li><a target="_blank" rel="noopener noreferrer" href="https://www.behance.net/"><img src="dist/images/share-behance.svg" alt="behance"></a></li>
+                                <li><a target="_blank" rel="noopener noreferrer" href="https://pinterest.com/pin/create/button/?url="><img src="dist/images/share-pinterest.svg" alt="pinterest"></a></li>
+                            </ul>
+
+                            <button class="copy-btn" id="copyUrlBtn">
+                                <img src="dist/images/copy-url-icon.svg" alt="Copy URL"> <span>Copy URL to
+                                    clipboard</span>
+                            </button>
+                        </div>
+
+                        <div class="post-nav">
+                            <a href="featured-post.html" class="post-card">
+                                <span class="nav-label d-flex align-items-center"><img class="me-2"
+                                        src="dist/images/arrow-left.svg" alt="arrow-left"> Previous Post</span>
+                                <div class="post-info">
+                                    <img class="post-thumb" src="dist/images/previous-post-thumb.png" alt="post thumb">
+                                    <div>
+                                        <h4>Exploring the Future of Web Design</h4>
+                                        <span class="d-inline-flex align-items-center gap-2 me-3"><img
+                                                src="dist/images/trending-post-clock.svg" alt="clock"> 5 Min
+                                            Read</span>
+                                        <span class="d-inline-flex align-items-center gap-2"><img
+                                                src="dist/images/trending-post-calendar.svg" alt="calendar"> Oct 17,
+                                            2025</span>
+                                    </div>
+                                </div>
+                            </a>
+
+                            <a href="featured-post.html" class="post-card">
+                                <span class="nav-label d-flex align-items-center"><img class="me-2"
+                                        src="dist/images/arrow-right.svg" alt="arrow-right"> Next Post</span>
+                                <div class="post-info">
+                                    <img class="post-thumb" src="dist/images/next-post-thumb.png" alt="post thumb">
+                                    <div>
+                                        <h4>Simple Habits to Improve Your Daily Routine</h4>
+                                        <span class="d-inline-flex align-items-center gap-2 me-3"><img
+                                                src="dist/images/trending-post-clock.svg" alt="clock"> 5 Min
+                                            Read</span>
+                                        <span class="d-inline-flex align-items-center gap-2"><img
+                                                src="dist/images/trending-post-calendar.svg" alt="calendar"> Oct 17,
+                                            2025</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+
+                        <div class="comments-section">
+                            <h3>Comments</h3>
+
+                            <div class="comment">
+                                <img src="dist/images/comments-img-1.png" alt="comment img">
+                                <div class="comment-content">
+                                    <h4>Jason Lee <span>October 11, 2025</span></h4>
+                                    <p>This is a really insightful article! I’ve been hearing a lot about AI lately, but
+                                        this post helped me understand how it actually fits into everyday life. The
+                                        examples you shared, especially about smart assistants and automation, made it
+                                        much easier to relate to. Looking forward to reading more posts like this!
+                                    </p>
+                                    <button class="reply-btn">Reply</button>
+                                </div>
+                            </div>
+
+                            <div class="comment">
+                                <img src="dist/images/comments-img-2.png" alt="comment img">
+                                <div class="comment-content">
+                                    <h4>Priya Verma <span>October 11, 2025</span></h4>
+                                    <p>Great explanation and very well written. I appreciate how you kept the language
+                                        simple while covering such an advanced topic. The section on benefits and
+                                        challenges was especially helpful—it gave a balanced perspective. Would love to
+                                        see more content on how AI can be used in small businesses.</p>
+                                    <button class="reply-btn">Reply</button>
+                                </div>
+                            </div>
+
+
+                            <h3 class="mt-4">Leave a comment</h3>
+
+                            <form class="comment-form">
+                                <div class="form-row">
+                                    <input type="text" placeholder="Your name">
+                                    <input type="email" placeholder="info@webmail.com">
+                                    <input type="text" placeholder="Website">
+                                </div>
+
+                                <textarea placeholder="Your message...."></textarea>
+
+                                <button type="submit" class="btn btn-arrow rounded-5 bg-light-primary-btn">
+                                    Submit comment <img src="dist/images/arrow-primary.svg" alt="btn-arrow">
+                                </button>
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-lg-4 order-lg-2 order-1">
+                    <div class="single-blog-sidebar">
+                        <div class="explore-category in-sidebar fade-animation">
+                            <h4>Explore by Category</h4>
+                            <div class="category-list">
+                                <span class="category-btn tech"><img src="dist/images/technology-icon.svg"
+                                        alt="Technology">
+                                    Technology</span>
+                                <span class="category-btn business"><img src="dist/images/business-icon.svg"
+                                        alt="Business">
+                                    Business</span>
+                                <span class="category-btn lifestyle"><img src="dist/images/lifestyle-icon.svg"
+                                        alt="Lifestyle"> Lifestyle</span>
+                                <span class="category-btn travel"><img src="dist/images/travel-icon.svg" alt="Travel">
+                                    Travel</span>
+                                <span class="category-btn health"><img src="dist/images/health-icon.svg" alt="Health">
+                                    Health</span>
+                                <span class="category-btn career"><img src="dist/images/career-icon.svg" alt="Career">
+                                    Career</span>
+                                <span class="category-btn education"><img src="dist/images/technology-icon.svg"
+                                        alt="Education"> Education</span>
+                            </div>
+                        </div>
+
+                        <div class="trending-post in-sidebar fade-animation">
+                            <h4>Trending Post</h4>
+                            <div class="border-bottom-row">
+                                <div class="right-side">
+                                    <div class="trending-post-thum trending-post-thum-1">
+                                        <img src="dist/images/trending-post-1.png" alt="trending-post">
+                                    </div>
+                                </div>
+                                <div class="left-side">
+                                    <div class="trending-post-right">
+                                        <a href="standard-post.html">
+                                            <h4>Building a Strong Personal Brand Online</h4>
+                                        </a>
+                                    </div>
+
+                                    <div class="trending-time-date border-0 pt-0">
+                                        <div class="time">
+                                            <img src="dist/images/trending-post-clock.svg" alt="clock-icon">
+                                            2 Min Read
+                                        </div>
+                                        <div class="date">
+                                            <img src="dist/images/trending-post-calendar.svg" alt="calendar-icon">
+                                            Jan 13, 2026
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="border-bottom-row">
+                                <div class="right-side">
+                                    <div class="trending-post-thum trending-post-thum-2">
+                                        <img src="dist/images/trending-post-2.png" alt="trending-post">
+                                    </div>
+                                </div>
+                                <div class="left-side">
+                                    <div class="trending-post-right">
+                                        <a href="standard-post.html">
+                                            <h4>Exploring the Future of Web Design</h4>
+                                        </a>
+                                    </div>
+
+                                    <div class="trending-time-date border-0 pt-0">
+                                        <div class="time">
+                                            <img src="dist/images/trending-post-clock.svg" alt="clock-icon">
+                                            2 Min Read
+                                        </div>
+                                        <div class="date">
+                                            <img src="dist/images/trending-post-calendar.svg" alt="calendar-icon">
+                                            Jan 13, 2026
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="border-bottom-row">
+                                <div class="right-side">
+                                    <div class="trending-post-thum trending-post-thum-3">
+                                        <img src="dist/images/trending-post-3.png" alt="trending-post">
+                                    </div>
+                                </div>
+                                <div class="left-side">
+                                    <div class="trending-post-right">
+                                        <a href="standard-post.html">
+                                            <h4>Simple Habits to Improve Your Daily Routine</h4>
+                                        </a>
+
+                                        <div class="trending-time-date border-0 pt-0">
+                                            <div class="time">
+                                                <img src="dist/images/trending-post-clock.svg" alt="clock-icon">
+                                                2 Min Read
+                                            </div>
+                                            <div class="date">
+                                                <img src="dist/images/trending-post-calendar.svg" alt="calendar-icon">
+                                                Jan 13, 2026
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ad-images mb-4 fade-animation">
+                            <img src="dist/images/ad-2.png" alt="ad">
+                        </div>
+
+                        <div class="tags mb-5 fade-animation">
+                            <h4>Tags:</h4>
+                            <ul>
+                                <li><a href="technologies-categories.html">People</a></li>
+                                <li><a href="technologies-categories.html">Creativity</a></li>
+                                <li><a href="technologies-categories.html">Technology</a></li>
+                                <li><a href="technologies-categories.html">Innovation</a></li>
+                                <li><a href="technologies-categories.html">Digital Art</a></li>
+                                <li><a href="technologies-categories.html">AI</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="ad-images px-5 mb-4 fade-animation">
+                            <img src="dist/images/ad-6.png" alt="ad">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscribe Form -->
+    <section class="subscribe-form mt-5 mb-4 fade-animation">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-11 mx-auto">
+                    <div class="subscribe-box">
+                        <div class="row align-items-center justify-content-between position-relative z-1">
+
+                            <!-- LEFT TEXT -->
+                            <div class="col-lg-6">
+                                <h4 class="subscribe-text mb-0 text-white">
+                                    Stay updated with the latest insights, tips, and trends — delivered straight to
+                                    your
+                                    inbox.
+                                </h4>
+                            </div>
+
+                            <!-- RIGHT FORM -->
+                            <div class="col-lg-5 mt-3 mt-lg-0">
+                                <form class="d-flex flex-wrap align-items-end gap-2 js-inline-feedback" action="#" method="post" novalidate>
+                                    <div class="flex-grow-1">
+                                        <label class="form-label small text-white mb-1">Your Email</label>
+                                        <input type="email" name="email" class="form-control" placeholder="Enter Your Email" aria-label="Email address" required>
+                                    </div>
+                                    <button type="submit" class="btn subscribe-btn">
+                                        Subscribe Now
+                                    </button>
+                                </form>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- Footer section -->
+    <footer class="footer-section fade-animation">
+        <div class="main-footer">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="col-lg-5 mb-3 mb-lg-0">
+                        <div class="footer-logo">
+                            <a href="index.html"><img class="footer-light-logo" alt="Footer logo" src="dist/images/logo.png"></a>
+                            <a href="index.html"><img class="footer-dark-logo" alt="Footer logo" src="dist/images/nexapress-white-logo.png"></a>
+                        </div>
+                        <div class="disclaimer">
+                            <p>Delivering exactly what was needed with a strong focus on detail, our team ensured a
+                                professional approach throughout—resulting in solutions that enhance efficiency and
+                                performance.</p>
+                        </div>
+                        <div class="foo-social">
+                            <ul>
+                                <li>
+                                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img alt="facebook"
+                                            src="dist/images/footer-facebook.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://x.com/" target="_blank" rel="noopener noreferrer"><img alt="twitter"
+                                            src="dist/images/footer-twitter.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img alt="insta"
+                                            src="dist/images/footer-insta.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><img alt="linkedIn"
+                                            src="dist/images/footer-linkedin.svg"></a>
+                                </li>
+                                <li>
+                                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img alt="youtube"
+                                            src="dist/images/footer-youtube.svg"></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <strong class="menu-title">Demo</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="index.html">Home Demo 1</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-2.html">Home Demo 2</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-3.html">Home Demo 3</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-4.html">Home Demo 4</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="home-page-5.html">Home Demo 5</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <strong class="menu-title">Features</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="standard-post.html">Standard Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="featured-post.html">Featured Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="split-post.html">Split Header Post</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="overlay-post.html">Overlay Post</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <strong class="menu-title">Categories</strong>
+                                <ul class="footer-menu">
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Trends</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Lifestyle</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Business</a>
+                                    </li>
+                                    <li class="footer-link">
+                                        <a href="technologies-categories.html">Technologies</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="foo-bottom">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <span class="copyright">Copyright © 2026 All Rights Reserved || Designed By Developer Nayem.</span>
+                        </div>
+                        <div class="col-lg-6 text-md-end mt-md-0 mt-3">
+                            <div class="policy">
+                                <a class="me-4" href="privacy-policy.html">Privacy Policy</a>
+                                <a href="terms-of-use.html">Terms of Use</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Background image -->
+    <div class="bottom-bg-image">
+        <img src="dist/images/footer-bg-img.png" alt="bg-top">
+    </div>
+
+
+    <!-- jquery JS -->
+    <script src="dist/js/jquery.min.js"></script>
+    <!-- bootstrap JS -->
+    <script src="dist/js/bootstrap.bundle.min.js"></script>
+    <!-- slick JS -->
+    <script src="dist/js/slick.min.js"></script>
+    <!-- common JS -->
+    <script src="dist/js/main.js"></script>
+</body>
+
+
+
+</html>
